@@ -1,0 +1,1 @@
+{"name":"skylily-secrets","version":"1.0.0","description":"Encrypted secrets manager","type":"module","bin":{"sky-secrets":"dist/index.js"},"scripts":{"build":"tsc"},"license":"MIT","devDependencies":{"typescript":"^5.3.0","@types/node":"^20.0.0"}}
